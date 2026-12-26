@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>org.example.ClipDeck</string>
+    <key>CFBundleName</key><string>ClipDeck</string>
+    <key>CFBundleDisplayName</key><string>ClipDeck</string>
+    <key>CFBundleExecutable</key><string>ClipDeck</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.8.2</string>
+    <key>CFBundleVersion</key><string>12</string>
+    <key>CFBundleIconFile</key><string>ClipDeck</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array><string>en</string><string>zh-Hans</string><string>zh-Hant</string></array>
+    <key>LSUIElement</key><true/>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSMultipleInstancesProhibited</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>从 ClipDeck 插入</string></dict>
+            <key>NSMessage</key><string>insertFromHistory</string>
+            <key>NSPortName</key><string>ClipDeck</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSKeyEquivalent</key><dict><key>default</key><string>$^@V</string></dict>
+            <key>NSTimeout</key><string>90000</string>
+            <key>NSReturnTypes</key>
+            <array>
+                <string>public.utf8-plain-text</string>
+                <string>public.rtf</string>
+                <string>public.tiff</string>
+                <string>public.png</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSPasteboardUsageDescription</key><string>ClipDeck keeps your clipboard history on this Mac so you can find and reuse items.</string>
+</dict>
+</plist>
